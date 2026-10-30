@@ -1,0 +1,6 @@
+{
+    "scope": "x_parc_info",
+    "scopeId": "8c9a2d4c1bb44c9d937dc6ed026a48ea",
+    "name": "Parc informatique",
+    "tsconfigPath": "./src/server/tsconfig.json"
+}
