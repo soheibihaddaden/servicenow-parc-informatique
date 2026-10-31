@@ -9,9 +9,37 @@ declare global {
                         table: 'sys_module'
                         id: 'b7e77392277349b3877d8fe214299a96'
                     }
+                    br_attribution_compteur: {
+                        table: 'sys_script'
+                        id: '78b52fab60e74e8b85d03e3b6972afd1'
+                    }
+                    br_attribution_controle: {
+                        table: 'sys_script'
+                        id: 'a3dba5fdc9c547b8bf45310e3e5e4969'
+                    }
+                    br_licence_postes: {
+                        table: 'sys_script'
+                        id: '7b9cca42646246ec9da524119ffea172'
+                    }
+                    br_materiel_disponibilite: {
+                        table: 'sys_script'
+                        id: '71dc12aaf4d84bc8846b4ee9dab78f58'
+                    }
+                    br_materiel_synchro: {
+                        table: 'sys_script'
+                        id: '1a6d6fc41d8241f6bc82a50896a80826'
+                    }
                     package_json: {
                         table: 'sys_module'
                         id: '7bc796cb3650454a99e58e43b2cea567'
+                    }
+                    'src_server_licence-rules_ts': {
+                        table: 'sys_module'
+                        id: '18057b1cfaf740358d4d03d159521c45'
+                    }
+                    'src_server_materiel-rules_ts': {
+                        table: 'sys_module'
+                        id: 'd69aa737cbee4eb59b91aa24b4fb5ecb'
                     }
                 }
                 composite: [
