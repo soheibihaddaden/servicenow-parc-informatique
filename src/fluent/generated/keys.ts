@@ -5,6 +5,54 @@ declare global {
         namespace Internal {
             interface Keys extends KeysRegistry {
                 explicit: {
+                    acl_attribution_create: {
+                        table: 'sys_security_acl'
+                        id: 'd54b4a860fc3493ebe5508991630b567'
+                    }
+                    acl_attribution_delete: {
+                        table: 'sys_security_acl'
+                        id: '3619d242d33c4ddfb7bb309bede24578'
+                    }
+                    acl_attribution_read: {
+                        table: 'sys_security_acl'
+                        id: 'd207731f48aa4fec9bec7dc2cdb7367a'
+                    }
+                    acl_attribution_write: {
+                        table: 'sys_security_acl'
+                        id: '66cd28706e54492a9e35842280dcdd9f'
+                    }
+                    acl_licence_create: {
+                        table: 'sys_security_acl'
+                        id: '9a8572918f7b4f3fa670a2d7d18926a8'
+                    }
+                    acl_licence_delete: {
+                        table: 'sys_security_acl'
+                        id: '752f1785976b49a8a33fbdcd93e90e59'
+                    }
+                    acl_licence_read: {
+                        table: 'sys_security_acl'
+                        id: 'dd376d6533fd45cf8dc6c4d5ace2f00e'
+                    }
+                    acl_licence_write: {
+                        table: 'sys_security_acl'
+                        id: '77536199a00c4583ad07b5fa1c00dafb'
+                    }
+                    acl_materiel_create: {
+                        table: 'sys_security_acl'
+                        id: '566979c0437249c28df7a8e6bbf557ac'
+                    }
+                    acl_materiel_delete: {
+                        table: 'sys_security_acl'
+                        id: 'a8172f1d855e4e02bfd5316fd17df96c'
+                    }
+                    acl_materiel_read: {
+                        table: 'sys_security_acl'
+                        id: 'c0cb59eaa3204a198ffee96b1c5b2ea0'
+                    }
+                    acl_materiel_write: {
+                        table: 'sys_security_acl'
+                        id: 'b28930d23b7a4236b7cbbb9d8870bb22'
+                    }
                     bom_json: {
                         table: 'sys_module'
                         id: 'b7e77392277349b3877d8fe214299a96'
@@ -28,6 +76,42 @@ declare global {
                     br_materiel_synchro: {
                         table: 'sys_script'
                         id: '1a6d6fc41d8241f6bc82a50896a80826'
+                    }
+                    menu_parc: {
+                        table: 'sys_app_application'
+                        id: 'dd1d6b73e4424ca59ca7c870a2017e93'
+                    }
+                    module_attributions: {
+                        table: 'sys_app_module'
+                        id: 'c4a089a30f5846a6af124eb5f236bd18'
+                    }
+                    module_licences_all: {
+                        table: 'sys_app_module'
+                        id: '4aa00d17a541497488d84856433fb946'
+                    }
+                    module_materiel_all: {
+                        table: 'sys_app_module'
+                        id: 'c9af94566cc1425c98da7cb8ee534d2e'
+                    }
+                    module_materiel_new: {
+                        table: 'sys_app_module'
+                        id: '0356b05b5c0242b1889290bc03a20c98'
+                    }
+                    module_materiel_reparation: {
+                        table: 'sys_app_module'
+                        id: '38b2b7429a1541edbaac5a04ffcf431f'
+                    }
+                    module_materiel_stock: {
+                        table: 'sys_app_module'
+                        id: '5450df8ad84c4c8cab6106f35c7b0416'
+                    }
+                    module_sep_licences: {
+                        table: 'sys_app_module'
+                        id: '5e390840fd1046ff8c41437c8c02a9d4'
+                    }
+                    module_sep_materiel: {
+                        table: 'sys_app_module'
+                        id: 'f6404a615ce145a881299b772195ea3f'
                     }
                     package_json: {
                         table: 'sys_module'
@@ -53,11 +137,59 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '055f821269584e54ab99411899c80830'
+                        key: {
+                            sys_ui_section: {
+                                id: 'f3d7724844ed4ffdb41f205c3d95bc03'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    caption: 'Licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.split'
+                            position: '4'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '0757e444e9a94c9e9a4e8c2c61c356de'
+                        key: {
+                            sys_security_acl: 'd54b4a860fc3493ebe5508991630b567'
+                            sys_user_role: {
+                                id: '5c8c653afd1f4557b46077e5da9d472b'
+                                key: {
+                                    name: 'x_parc_info.manager'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_choice_set'
                         id: '0875eb9d8f214e36b84331011d59afe8'
                         key: {
                             name: 'x_parc_info_materiel'
                             element: 'status'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '08b08d72ca3640ffb67b06a864029845'
+                        key: {
+                            sys_security_acl: 'c0cb59eaa3204a198ffee96b1c5b2ea0'
+                            sys_user_role: {
+                                id: 'cdbe27643a744328befe525d40dfb6f2'
+                                key: {
+                                    name: 'x_parc_info.user'
+                                }
+                            }
                         }
                     },
                     {
@@ -70,11 +202,129 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '0e53488f93894cd0abf36d1d870322ee'
+                        key: {
+                            list_id: {
+                                id: 'b6226105c459498ca4d46e73ddf51ac7'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'type'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '10c71143f09845a8a9319c599abad84f'
+                        key: {
+                            list_id: {
+                                id: '191f31bf545d4f33a1a5bf5cd22c8ece'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'used_seats'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_section'
+                        id: '10dd8248dae84760ae5c6a0e56a18690'
+                        key: {
+                            name: 'x_parc_info_materiel'
+                            caption: 'Matériel'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '13013fd4d28b46fdb60da433e9332191'
                         key: {
                             name: 'x_parc_info_attribution'
                             element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '136345a1642a48f9949f145f8d1e7c49'
+                        key: {
+                            sys_security_acl: '566979c0437249c28df7a8e6bbf557ac'
+                            sys_user_role: {
+                                id: '5c8c653afd1f4557b46077e5da9d472b'
+                                key: {
+                                    name: 'x_parc_info.manager'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '143034bd3eb24e48be89520739caa202'
+                        key: {
+                            sys_ui_section: {
+                                id: '10dd8248dae84760ae5c6a0e56a18690'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Matériel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'notes'
+                            position: '10'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '15dd97fff2c84f5bbba6fed496d35f83'
+                        key: {
+                            sys_ui_section: {
+                                id: 'f3d7724844ed4ffdb41f205c3d95bc03'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    caption: 'Licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'total_seats'
+                            position: '5'
                         }
                     },
                     {
@@ -84,6 +334,23 @@ declare global {
                             name: 'x_parc_info_materiel'
                             element: 'assigned_on'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list'
+                        id: '191f31bf545d4f33a1a5bf5cd22c8ece'
+                        key: {
+                            name: 'x_parc_info_licence'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'NULL'
                         }
                     },
                     {
@@ -104,11 +371,178 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_form_section'
+                        id: '1fc93ee030714786a41165aaff0e7e0f'
+                        key: {
+                            sys_ui_form: {
+                                id: '8d4963a231604777b0cff487403b4a9b'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: '10dd8248dae84760ae5c6a0e56a18690'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Matériel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '20d79c101fee4d9982ea1f8c01c5a661'
+                        key: {
+                            sys_ui_section: {
+                                id: '10dd8248dae84760ae5c6a0e56a18690'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Matériel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'number'
+                            position: '1'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '21da463e8f694aa581ce5393bd3dd3fd'
                         key: {
                             name: 'x_parc_info_licence'
                             element: 'name'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '22ee09127ace41a88e8513a76b3f8ee1'
+                        key: {
+                            sys_ui_section: {
+                                id: '10dd8248dae84760ae5c6a0e56a18690'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Matériel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.begin_split'
+                            position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '25bceef432b44c28b29028b7102842e8'
+                        key: {
+                            list_id: {
+                                id: '191f31bf545d4f33a1a5bf5cd22c8ece'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'total_seats'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '291dce1f0a174eac928e7f5755b9dff5'
+                        key: {
+                            sys_ui_section: {
+                                id: 'bb08c818664846d398c1689e30ff19df'
+                                key: {
+                                    name: 'x_parc_info_attribution'
+                                    caption: 'Attribution de licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'assigned_on'
+                            position: '2'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '29b33e39170f448d9b854aea55c85d21'
+                        key: {
+                            sys_ui_section: {
+                                id: 'bb08c818664846d398c1689e30ff19df'
+                                key: {
+                                    name: 'x_parc_info_attribution'
+                                    caption: 'Attribution de licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'licence'
+                            position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '2a1aa14ba4264b209840c731c92b2fa2'
+                        key: {
+                            list_id: {
+                                id: 'b9c44f2b6ffc467f8a3afd3d24b363e7'
+                                key: {
+                                    name: 'x_parc_info_attribution'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'licence'
                         }
                     },
                     {
@@ -121,12 +555,85 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_form'
+                        id: '2b050ef9eacf4b29a2cb8433ea6c04a0'
+                        key: {
+                            name: 'x_parc_info_licence'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '2b81eef3f87d419abdb4d64212a50b28'
+                        key: {
+                            sys_security_acl: 'd207731f48aa4fec9bec7dc2cdb7367a'
+                            sys_user_role: {
+                                id: 'cdbe27643a744328befe525d40dfb6f2'
+                                key: {
+                                    name: 'x_parc_info.user'
+                                }
+                            }
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '2bab1837cad04ca1a1d0ca77a55dbead'
                         key: {
                             name: 'x_parc_info_materiel'
                             element: 'assigned_to'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '32eecd7600e64638a3a14114ea8f126f'
+                        key: {
+                            sys_security_acl: '77536199a00c4583ad07b5fa1c00dafb'
+                            sys_user_role: {
+                                id: '5c8c653afd1f4557b46077e5da9d472b'
+                                key: {
+                                    name: 'x_parc_info.manager'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form_section'
+                        id: '3c554c6c90294667a03419c1449ea189'
+                        key: {
+                            sys_ui_form: {
+                                id: '2b050ef9eacf4b29a2cb8433ea6c04a0'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: 'bfc74d0e1a094f44a9311f0f6a038bfe'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    caption: 'Utilisateurs de la licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
                         }
                     },
                     {
@@ -150,12 +657,94 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_section'
+                        id: '41ce6fd937db4605a4f783ad9bb08db7'
+                        key: {
+                            name: 'x_parc_info_materiel'
+                            caption: 'Achat et garantie'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '42304ff15b9447b28147e55cf9ab9131'
+                        key: {
+                            list_id: {
+                                id: '191f31bf545d4f33a1a5bf5cd22c8ece'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'expiration_date'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '42e816db05764bd4bbf0688759f8e7d1'
+                        key: {
+                            sys_ui_section: {
+                                id: '41ce6fd937db4605a4f783ad9bb08db7'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Achat et garantie'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'purchase_date'
+                            position: '1'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '44777891da564d389c05ef3a351c87f5'
                         key: {
                             name: 'x_parc_info_licence'
                             element: 'used_seats'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '482da04c586c48098ad2d9965506c78a'
+                        key: {
+                            sys_ui_section: {
+                                id: '10dd8248dae84760ae5c6a0e56a18690'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Matériel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'type'
+                            position: '3'
                         }
                     },
                     {
@@ -171,6 +760,19 @@ declare global {
                         key: {
                             name: 'x_parc_info_materiel'
                             element: 'assigned_to'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '495db9d49ec5443b963b3be2dbe29dd7'
+                        key: {
+                            sys_security_acl: 'b28930d23b7a4236b7cbbb9d8870bb22'
+                            sys_user_role: {
+                                id: '5c8c653afd1f4557b46077e5da9d472b'
+                                key: {
+                                    name: 'x_parc_info.manager'
+                                }
+                            }
                         }
                     },
                     {
@@ -190,6 +792,39 @@ declare global {
                             value: 'retired'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form_section'
+                        id: '4c33a40ecd014c16aad5c102b8155a67'
+                        key: {
+                            sys_ui_form: {
+                                id: '2b050ef9eacf4b29a2cb8433ea6c04a0'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: 'f3d7724844ed4ffdb41f205c3d95bc03'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    caption: 'Licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
                         }
                     },
                     {
@@ -229,6 +864,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '57a079f447614b779d3e6a26bd20cf96'
+                        key: {
+                            sys_ui_section: {
+                                id: 'f3d7724844ed4ffdb41f205c3d95bc03'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    caption: 'Licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'vendor'
+                            position: '2'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: '588ca33845f044498bd386a138fe30b4'
                         key: {
@@ -252,6 +909,53 @@ declare global {
                         id: '5c8c653afd1f4557b46077e5da9d472b'
                         key: {
                             name: 'x_parc_info.manager'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form'
+                        id: '62a099fa2b244aeb8cd96bcbe0dc9707'
+                        key: {
+                            name: 'x_parc_info_attribution'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form_section'
+                        id: '65ecf15795fa4db1bf3c617434578d6a'
+                        key: {
+                            sys_ui_form: {
+                                id: '8d4963a231604777b0cff487403b4a9b'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: '41ce6fd937db4605a4f783ad9bb08db7'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Achat et garantie'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
                         }
                     },
                     {
@@ -289,12 +993,56 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '6cecdda46ef04db4844ee3c780c1b672'
+                        key: {
+                            sys_ui_section: {
+                                id: '10dd8248dae84760ae5c6a0e56a18690'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Matériel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'name'
+                            position: '2'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '6d2c8820aa104d81bbd2fe2e803025b9'
                         key: {
                             name: 'x_parc_info_attribution'
                             element: 'assigned_on'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '6dadcd2d4f0145b98484f75cc3255624'
+                        key: {
+                            sys_ui_section: {
+                                id: '10dd8248dae84760ae5c6a0e56a18690'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Matériel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'assigned_on'
+                            position: '8'
                         }
                     },
                     {
@@ -320,12 +1068,128 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: '73a2ed57b1eb42d1a683f3d40f2433f7'
+                        key: {
+                            list_id: {
+                                id: 'b6226105c459498ca4d46e73ddf51ac7'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'number'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '7b9eff70de7f4f22a8517d05fbe44b0e'
+                        key: {
+                            sys_ui_section: {
+                                id: 'f3d7724844ed4ffdb41f205c3d95bc03'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    caption: 'Licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'used_seats'
+                            position: '6'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '7ced5baba341427f9f61b36195ea17a1'
+                        key: {
+                            sys_ui_section: {
+                                id: '41ce6fd937db4605a4f783ad9bb08db7'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Achat et garantie'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.begin_split'
+                            position: '0'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '807a4bd097c341e6970c80173c04570a'
                         key: {
                             name: 'x_parc_info_attribution'
                             element: 'assigned_to'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: '8877ced4f6e6434eb106ae33dd458b4e'
+                        key: {
+                            sys_security_acl: '66cd28706e54492a9e35842280dcdd9f'
+                            sys_user_role: {
+                                id: '5c8c653afd1f4557b46077e5da9d472b'
+                                key: {
+                                    name: 'x_parc_info.manager'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '8a0855fda8534b24a3657ba80cd36eda'
+                        key: {
+                            sys_ui_section: {
+                                id: '10dd8248dae84760ae5c6a0e56a18690'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Matériel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'status'
+                            position: '6'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form'
+                        id: '8d4963a231604777b0cff487403b4a9b'
+                        key: {
+                            name: 'x_parc_info_materiel'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
                         }
                     },
                     {
@@ -344,11 +1208,78 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: '9aeda634fb72464ba9145971e600934f'
+                        key: {
+                            sys_ui_section: {
+                                id: 'f3d7724844ed4ffdb41f205c3d95bc03'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    caption: 'Licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.begin_split'
+                            position: '0'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: '9b09c085a413430ab233e54b4e950673'
+                        key: {
+                            list_id: {
+                                id: 'b9c44f2b6ffc467f8a3afd3d24b363e7'
+                                key: {
+                                    name: 'x_parc_info_attribution'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'assigned_to'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: '9c4c730fa22b4434b86bac5e59692c53'
                         key: {
                             name: 'x_parc_info_licence'
                             element: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: '9ed20248eb3a44968f181f05707c2da9'
+                        key: {
+                            sys_ui_section: {
+                                id: '10dd8248dae84760ae5c6a0e56a18690'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Matériel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'serial_number'
+                            position: '4'
                         }
                     },
                     {
@@ -377,6 +1308,178 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: 'aed4eb9a68544bd284e282c1a4611043'
+                        key: {
+                            list_id: {
+                                id: '191f31bf545d4f33a1a5bf5cd22c8ece'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'vendor'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_form_section'
+                        id: 'aee2609b223b4adc86c2e7822f5f8cc2'
+                        key: {
+                            sys_ui_form: {
+                                id: '62a099fa2b244aeb8cd96bcbe0dc9707'
+                                key: {
+                                    name: 'x_parc_info_attribution'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            sys_ui_section: {
+                                id: 'bb08c818664846d398c1689e30ff19df'
+                                key: {
+                                    name: 'x_parc_info_attribution'
+                                    caption: 'Attribution de licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'b0d14d79e93d4aefaab504d4cb0311c6'
+                        key: {
+                            sys_ui_section: {
+                                id: '10dd8248dae84760ae5c6a0e56a18690'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Matériel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.split'
+                            position: '5'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list'
+                        id: 'b6226105c459498ca4d46e73ddf51ac7'
+                        key: {
+                            name: 'x_parc_info_materiel'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list'
+                        id: 'b9c44f2b6ffc467f8a3afd3d24b363e7'
+                        key: {
+                            name: 'x_parc_info_attribution'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                            element: 'NULL'
+                            relationship: 'NULL'
+                            parent: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_section'
+                        id: 'bb08c818664846d398c1689e30ff19df'
+                        key: {
+                            name: 'x_parc_info_attribution'
+                            caption: 'Attribution de licence'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'bbcd0f06bc68448d9a576bcd19946167'
+                        key: {
+                            sys_ui_section: {
+                                id: '41ce6fd937db4605a4f783ad9bb08db7'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Achat et garantie'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'warranty_end'
+                            position: '3'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: 'bc7f1012f76d4d3f92bcfe67fb577511'
+                        key: {
+                            list_id: {
+                                id: 'b6226105c459498ca4d46e73ddf51ac7'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'warranty_end'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'bcf1b67f5da746e48c264c6ab031a194'
                         key: {
@@ -395,6 +1498,28 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'beee3acd6d564cb2a36a73198b1a819e'
+                        key: {
+                            sys_ui_section: {
+                                id: '41ce6fd937db4605a4f783ad9bb08db7'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Achat et garantie'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.split'
+                            position: '2'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: 'bf7695d940d2488d9f856ce5fb3500cd'
                         key: {
@@ -406,11 +1531,72 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_section'
+                        id: 'bfc74d0e1a094f44a9311f0f6a038bfe'
+                        key: {
+                            name: 'x_parc_info_licence'
+                            caption: 'Utilisateurs de la licence'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'c10be3647757493fb2224d6e6e8a2744'
                         key: {
                             name: 'x_parc_info_materiel'
                             element: 'name'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: 'c19a762bc48944999934a03ddf021447'
+                        key: {
+                            list_id: {
+                                id: 'b6226105c459498ca4d46e73ddf51ac7'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'serial_number'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: 'c33f35633af84e339615a96e7a7bc481'
+                        key: {
+                            list_id: {
+                                id: 'b6226105c459498ca4d46e73ddf51ac7'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'assigned_to'
                         }
                     },
                     {
@@ -430,11 +1616,56 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: 'cd54e41a9c0d4c96820abfb81eaf7aee'
+                        key: {
+                            list_id: {
+                                id: 'b9c44f2b6ffc467f8a3afd3d24b363e7'
+                                key: {
+                                    name: 'x_parc_info_attribution'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'assigned_on'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'cd73ccf121b94fedb2d716ea7184f8b5'
                         key: {
                             name: 'x_parc_info_attribution'
                             element: 'assigned_to'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'cdaef012e35048699a73437725e598bd'
+                        key: {
+                            sys_ui_section: {
+                                id: 'f3d7724844ed4ffdb41f205c3d95bc03'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    caption: 'Licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.end_split'
+                            position: '7'
                         }
                     },
                     {
@@ -451,6 +1682,55 @@ declare global {
                             name: 'x_parc_info_materiel'
                             element: 'serial_number'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'cfae40f932254908b0c13f59b807100d'
+                        key: {
+                            sys_security_acl: '3619d242d33c4ddfb7bb309bede24578'
+                            sys_user_role: {
+                                id: '5c8c653afd1f4557b46077e5da9d472b'
+                                key: {
+                                    name: 'x_parc_info.manager'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'cfee7490653a4a1b91fe9f6cb2d8cdff'
+                        key: {
+                            sys_security_acl: '9a8572918f7b4f3fa670a2d7d18926a8'
+                            sys_user_role: {
+                                id: '5c8c653afd1f4557b46077e5da9d472b'
+                                key: {
+                                    name: 'x_parc_info.manager'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: 'd01eb93b280f403492977f6fcad6662b'
+                        key: {
+                            list_id: {
+                                id: 'b6226105c459498ca4d46e73ddf51ac7'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'status'
                         }
                     },
                     {
@@ -486,12 +1766,56 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'd9edf76e114648329a2c076d0443a25d'
+                        key: {
+                            sys_ui_section: {
+                                id: 'bfc74d0e1a094f44a9311f0f6a038bfe'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    caption: 'Utilisateurs de la licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '12M.x_parc_info_licence.x_parc_info_attribution.licence'
+                            position: '0'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: 'db30678a93794f1694148309397290c3'
                         key: {
                             name: 'x_parc_info_licence'
                             element: 'name'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'dc11b4ff4da249d6810ccdcd7b759c3b'
+                        key: {
+                            sys_ui_section: {
+                                id: '41ce6fd937db4605a4f783ad9bb08db7'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Achat et garantie'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.end_split'
+                            position: '4'
                         }
                     },
                     {
@@ -529,6 +1853,63 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'e89fcebb95d446e7b82282fc6ed7bb11'
+                        key: {
+                            sys_ui_section: {
+                                id: 'f3d7724844ed4ffdb41f205c3d95bc03'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    caption: 'Licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'name'
+                            position: '1'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'edc0d504ce35454faaa9cedb28c4f73e'
+                        key: {
+                            sys_security_acl: '752f1785976b49a8a33fbdcd93e90e59'
+                            sys_user_role: {
+                                id: '5c8c653afd1f4557b46077e5da9d472b'
+                                key: {
+                                    name: 'x_parc_info.manager'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'edfe1c7ae03e49f498f5fbf166f5e6f8'
+                        key: {
+                            sys_ui_section: {
+                                id: 'f3d7724844ed4ffdb41f205c3d95bc03'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    caption: 'Licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'expiration_date'
+                            position: '3'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'ee6abeb3eaae4c14914b22f6291dd64c'
                         key: {
@@ -546,6 +1927,29 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_list_element'
+                        id: 'f12ef777c2964c5f902105b08f0b5384'
+                        key: {
+                            list_id: {
+                                id: 'b6226105c459498ca4d46e73ddf51ac7'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'name'
+                        }
+                    },
+                    {
                         table: 'sys_choice'
                         id: 'f1b95fdc30d945c7afb0aad63458539f'
                         key: {
@@ -554,6 +1958,69 @@ declare global {
                             value: 'in_repair'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_section'
+                        id: 'f3d7724844ed4ffdb41f205c3d95bc03'
+                        key: {
+                            name: 'x_parc_info_licence'
+                            caption: 'Licence'
+                            view: {
+                                id: 'Default view'
+                                key: {
+                                    name: 'NULL'
+                                }
+                            }
+                            sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'f4fe858f810e40bcb03cdefa8ccded56'
+                        key: {
+                            sys_ui_section: {
+                                id: 'bb08c818664846d398c1689e30ff19df'
+                                key: {
+                                    name: 'x_parc_info_attribution'
+                                    caption: 'Attribution de licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'assigned_to'
+                            position: '1'
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'f69dfdc3266f4807b65191e663cafbe5'
+                        key: {
+                            sys_security_acl: 'a8172f1d855e4e02bfd5316fd17df96c'
+                            sys_user_role: {
+                                id: '5c8c653afd1f4557b46077e5da9d472b'
+                                key: {
+                                    name: 'x_parc_info.manager'
+                                }
+                            }
+                        }
+                    },
+                    {
+                        table: 'sys_security_acl_role'
+                        id: 'f6e189de48084470908b76078fa7a39a'
+                        key: {
+                            sys_security_acl: 'dd376d6533fd45cf8dc6c4d5ace2f00e'
+                            sys_user_role: {
+                                id: 'cdbe27643a744328befe525d40dfb6f2'
+                                key: {
+                                    name: 'x_parc_info.user'
+                                }
+                            }
                         }
                     },
                     {
@@ -568,11 +2035,78 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_element'
+                        id: 'f9c9bf97c23a48cead02497392f0bd37'
+                        key: {
+                            sys_ui_section: {
+                                id: '10dd8248dae84760ae5c6a0e56a18690'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Matériel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: '.end_split'
+                            position: '9'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'fc7a943dc35942dbad9d5a696ad47d2a'
                         key: {
                             name: 'x_parc_info_materiel'
                             element: 'serial_number'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_element'
+                        id: 'fd72b9b4dc8946adb4825e308587c975'
+                        key: {
+                            sys_ui_section: {
+                                id: '10dd8248dae84760ae5c6a0e56a18690'
+                                key: {
+                                    name: 'x_parc_info_materiel'
+                                    caption: 'Matériel'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                }
+                            }
+                            element: 'assigned_to'
+                            position: '7'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_list_element'
+                        id: 'fe7ea5b30a324af0b19cbb7ecee2cc2a'
+                        key: {
+                            list_id: {
+                                id: '191f31bf545d4f33a1a5bf5cd22c8ece'
+                                key: {
+                                    name: 'x_parc_info_licence'
+                                    view: {
+                                        id: 'Default view'
+                                        key: {
+                                            name: 'NULL'
+                                        }
+                                    }
+                                    sys_domain: 'global'
+                                    element: 'NULL'
+                                    relationship: 'NULL'
+                                    parent: 'NULL'
+                                }
+                            }
+                            element: 'name'
                         }
                     },
                 ]
