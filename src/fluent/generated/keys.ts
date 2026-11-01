@@ -77,6 +77,10 @@ declare global {
                         table: 'sys_script'
                         id: '1a6d6fc41d8241f6bc82a50896a80826'
                     }
+                    cs_materiel_attribue_a: {
+                        table: 'sys_script_client'
+                        id: '7e00333d67a243838e03567d43ce44e8'
+                    }
                     menu_parc: {
                         table: 'sys_app_application'
                         id: 'dd1d6b73e4424ca59ca7c870a2017e93'
@@ -926,6 +930,20 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_policy_action'
+                        id: '653aa4ed922f403db9191f9943d079bc'
+                        key: {
+                            ui_policy: {
+                                id: 'f2b8a3f8b9b940e4ad48a7e5711ac129'
+                                key: {
+                                    table: 'x_parc_info_materiel'
+                                    short_description: 'Parc - Matériel retiré en lecture seule'
+                                }
+                            }
+                            field: 'type'
+                        }
+                    },
+                    {
                         table: 'sys_ui_form_section'
                         id: '65ecf15795fa4db1bf3c617434578d6a'
                         key: {
@@ -990,6 +1008,20 @@ declare global {
                         key: {
                             category: 'x_parc_info_materiel'
                             prefix: 'MAT'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_policy_action'
+                        id: '6c79b2ad140c4b64901df656dd1789ca'
+                        key: {
+                            ui_policy: {
+                                id: 'de726218ec0b46789c71e8c7805643ff'
+                                key: {
+                                    table: 'x_parc_info_materiel'
+                                    short_description: 'Parc - Utilisateur obligatoire si le matériel est attribué'
+                                }
+                            }
+                            field: 'assigned_to'
                         }
                     },
                     {
@@ -1383,6 +1415,20 @@ declare global {
                             }
                             element: '.split'
                             position: '5'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_policy_action'
+                        id: 'b2a5b17f605f47b2bd9dd9c26d761a6f'
+                        key: {
+                            ui_policy: {
+                                id: 'f2b8a3f8b9b940e4ad48a7e5711ac129'
+                                key: {
+                                    table: 'x_parc_info_materiel'
+                                    short_description: 'Parc - Matériel retiré en lecture seule'
+                                }
+                            }
+                            field: 'serial_number'
                         }
                     },
                     {
@@ -1819,11 +1865,33 @@ declare global {
                         }
                     },
                     {
+                        table: 'sys_ui_policy'
+                        id: 'de726218ec0b46789c71e8c7805643ff'
+                        key: {
+                            table: 'x_parc_info_materiel'
+                            short_description: 'Parc - Utilisateur obligatoire si le matériel est attribué'
+                        }
+                    },
+                    {
                         table: 'sys_dictionary'
                         id: 'dec203b169df4e7c9186925941c37b12'
                         key: {
                             name: 'x_parc_info_materiel'
                             element: 'notes'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_policy_action'
+                        id: 'e11f40c80551472fa3446443a5d09cd6'
+                        key: {
+                            ui_policy: {
+                                id: 'f2b8a3f8b9b940e4ad48a7e5711ac129'
+                                key: {
+                                    table: 'x_parc_info_materiel'
+                                    short_description: 'Parc - Matériel retiré en lecture seule'
+                                }
+                            }
+                            field: 'assigned_to'
                         }
                     },
                     {
@@ -1958,6 +2026,14 @@ declare global {
                             value: 'in_repair'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'sys_ui_policy'
+                        id: 'f2b8a3f8b9b940e4ad48a7e5711ac129'
+                        key: {
+                            table: 'x_parc_info_materiel'
+                            short_description: 'Parc - Matériel retiré en lecture seule'
                         }
                     },
                     {
