@@ -77,9 +77,49 @@ declare global {
                         table: 'sys_script'
                         id: '1a6d6fc41d8241f6bc82a50896a80826'
                     }
+                    cat_demande_materiel: {
+                        table: 'sc_cat_item'
+                        id: '1d9d821568684afca2d49abddb0c2782'
+                    }
                     cs_materiel_attribue_a: {
                         table: 'sys_script_client'
                         id: '7e00333d67a243838e03567d43ce44e8'
+                    }
+                    flow_approbation_manager: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: '93c4b6493ee14d43846f6294762ee74e'
+                    }
+                    flow_cloture_ok: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: '37a29348840f4288989a4d1a243c2e22'
+                    }
+                    flow_cloture_refus: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: 'ab916543e64d448da0d6fee7bdcd0dad'
+                    }
+                    flow_demande_materiel: {
+                        table: 'sys_hub_flow'
+                        id: '7385ea3c783a4180a76903ab6bafc740'
+                    }
+                    flow_demande_materiel_trigger: {
+                        table: 'sys_hub_trigger_instance_v2'
+                        id: 'ddb63cd8829945f1b464a981d8f564ac'
+                    }
+                    flow_si_approuve: {
+                        table: 'sys_hub_flow_logic_instance_v2'
+                        id: 'f767c1eab5d3410fb2ea30f6d8410be9'
+                    }
+                    flow_sinon_refuse: {
+                        table: 'sys_hub_flow_logic_instance_v2'
+                        id: '33566c0f295e4b4a90166c6ee4966c94'
+                    }
+                    flow_tache_preparation: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: '1e977a9e335a49b29568c6cab0dba9b6'
+                    }
+                    flow_variables: {
+                        table: 'sys_hub_action_instance_v2'
+                        id: 'e74df85b56414bf084260de61b21406e'
                     }
                     menu_parc: {
                         table: 'sys_app_application'
@@ -652,6 +692,36 @@ declare global {
                         }
                     },
                     {
+                        table: 'question_choice'
+                        id: '4084430051244dc19dd998a6a1bcd37b'
+                        key: {
+                            question: {
+                                id: '6a7d1f50a149491ab28612887016ec72'
+                                key: {
+                                    cat_item: '1d9d821568684afca2d49abddb0c2782'
+                                    variable_set: 'NULL'
+                                    name: 'type_materiel'
+                                }
+                            }
+                            value: 'desktop'
+                        }
+                    },
+                    {
+                        table: 'question_choice'
+                        id: '41827ecdb86940c6b2caaf6d657e4850'
+                        key: {
+                            question: {
+                                id: '6a7d1f50a149491ab28612887016ec72'
+                                key: {
+                                    cat_item: '1d9d821568684afca2d49abddb0c2782'
+                                    variable_set: 'NULL'
+                                    name: 'type_materiel'
+                                }
+                            }
+                            value: 'monitor'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '419fef8f8f9c40c98a71f96c6f7b20dc'
                         key: {
@@ -859,6 +929,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'sc_cat_item_category'
+                        id: '50116325860b4f4689604c19d46ae418'
+                        key: {
+                            sc_cat_item: '1d9d821568684afca2d49abddb0c2782'
+                            sc_category: 'd258b953c611227a0146101fb1be7c31'
+                        }
+                    },
+                    {
                         table: 'sys_documentation'
                         id: '558c9b0f6eee4066868c391daef32708'
                         key: {
@@ -898,6 +976,15 @@ declare global {
                             value: 'assigned'
                             language: 'en'
                             dependent_value: 'NULL'
+                        }
+                    },
+                    {
+                        table: 'item_option_new'
+                        id: '59a3173c20d84450a27307e9a5335379'
+                        key: {
+                            cat_item: '1d9d821568684afca2d49abddb0c2782'
+                            variable_set: 'NULL'
+                            name: 'date_souhaitee'
                         }
                     },
                     {
@@ -1000,6 +1087,15 @@ declare global {
                         key: {
                             name: 'x_parc_info_materiel'
                             element: 'status'
+                        }
+                    },
+                    {
+                        table: 'item_option_new'
+                        id: '6a7d1f50a149491ab28612887016ec72'
+                        key: {
+                            cat_item: '1d9d821568684afca2d49abddb0c2782'
+                            variable_set: 'NULL'
+                            name: 'type_materiel'
                         }
                     },
                     {
@@ -1230,6 +1326,15 @@ declare global {
                         key: {
                             name: 'x_parc_info_licence'
                             element: 'total_seats'
+                        }
+                    },
+                    {
+                        table: 'item_option_new'
+                        id: '8f608973e09e4a55bb52f3a7f92bf241'
+                        key: {
+                            cat_item: '1d9d821568684afca2d49abddb0c2782'
+                            variable_set: 'NULL'
+                            name: 'justification'
                         }
                     },
                     {
@@ -1478,6 +1583,14 @@ declare global {
                                 }
                             }
                             sys_domain: 'global'
+                        }
+                    },
+                    {
+                        table: 'sc_cat_item_catalog'
+                        id: 'bb6a49d7f1b9431bb73033f43f0fe6e1'
+                        key: {
+                            sc_cat_item: '1d9d821568684afca2d49abddb0c2782'
+                            sc_catalog: 'e0d08b13c3330100c8b837659bba8fb4'
                         }
                     },
                     {
@@ -1802,6 +1915,21 @@ declare global {
                             name: 'x_parc_info_materiel'
                             element: 'number'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'question_choice'
+                        id: 'd74886f1069d48498d18e5621e8978cd'
+                        key: {
+                            question: {
+                                id: '6a7d1f50a149491ab28612887016ec72'
+                                key: {
+                                    cat_item: '1d9d821568684afca2d49abddb0c2782'
+                                    variable_set: 'NULL'
+                                    name: 'type_materiel'
+                                }
+                            }
+                            value: 'laptop'
                         }
                     },
                     {
