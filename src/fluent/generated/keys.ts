@@ -85,6 +85,46 @@ declare global {
                         table: 'sys_script_client'
                         id: '7e00333d67a243838e03567d43ce44e8'
                     }
+                    dashboard_parc: {
+                        table: 'par_dashboard'
+                        id: 'd213f32cf0a1412595b3c36ebabc6861'
+                    }
+                    dashboard_parc_tab: {
+                        table: 'par_dashboard_tab'
+                        id: 'c4cd4693a6a44e3f98e2eecf70fcedfc'
+                    }
+                    demo_licence_1: {
+                        table: 'x_parc_info_licence'
+                        id: '88c8eb0ba3ff4aa2945618f2c7ccb0e7'
+                    }
+                    demo_licence_2: {
+                        table: 'x_parc_info_licence'
+                        id: 'fb34c1cdccf5477d895e98824afb75bf'
+                    }
+                    demo_licence_3: {
+                        table: 'x_parc_info_licence'
+                        id: 'ff682b5ad4014691bc620c4fac05d892'
+                    }
+                    demo_materiel_1: {
+                        table: 'x_parc_info_materiel'
+                        id: 'b6da6c9e0826486d84431e58281018e0'
+                    }
+                    demo_materiel_2: {
+                        table: 'x_parc_info_materiel'
+                        id: '156899ba844446db9ea1be4bd5f56919'
+                    }
+                    demo_materiel_3: {
+                        table: 'x_parc_info_materiel'
+                        id: 'd8a714f5f52f41a381f90565a2dbb03b'
+                    }
+                    demo_materiel_4: {
+                        table: 'x_parc_info_materiel'
+                        id: 'ed0a11e6e3c4430cacefc7c106e94390'
+                    }
+                    demo_materiel_5: {
+                        table: 'x_parc_info_materiel'
+                        id: 'ba8c95c947c04fb2be0bcda4c45619cf'
+                    }
                     flow_approbation_manager: {
                         table: 'sys_hub_action_instance_v2'
                         id: '93c4b6493ee14d43846f6294762ee74e'
@@ -168,6 +208,26 @@ declare global {
                     'src_server_materiel-rules_ts': {
                         table: 'sys_module'
                         id: 'd69aa737cbee4eb59b91aa24b4fb5ecb'
+                    }
+                    widget_attribue: {
+                        table: 'par_dashboard_widget'
+                        id: '083f53f3b7434f738ae97a5653d8c223'
+                    }
+                    widget_en_stock: {
+                        table: 'par_dashboard_widget'
+                        id: '9e35c909c1584a60853767060e9e4f11'
+                    }
+                    widget_par_statut: {
+                        table: 'par_dashboard_widget'
+                        id: 'e2ddfcabdf0f40e0a2087824af8302d1'
+                    }
+                    widget_par_type: {
+                        table: 'par_dashboard_widget'
+                        id: 'e658844ec7d142c5a672cd76ed153592'
+                    }
+                    widget_reparation: {
+                        table: 'par_dashboard_widget'
+                        id: 'fde1a49643e14f3e8c596b50697aef4c'
                     }
                 }
                 composite: [
@@ -500,6 +560,14 @@ declare global {
                         }
                     },
                     {
+                        table: 'par_dashboard_canvas'
+                        id: '2396dd9961cf4df4882e2bc5afda8962'
+                        key: {
+                            dashboard: 'd213f32cf0a1412595b3c36ebabc6861'
+                            dashboard_tab: 'c4cd4693a6a44e3f98e2eecf70fcedfc'
+                        }
+                    },
+                    {
                         table: 'sys_ui_list_element'
                         id: '25bceef432b44c28b29028b7102842e8'
                         key: {
@@ -632,6 +700,21 @@ declare global {
                             name: 'x_parc_info_materiel'
                             element: 'assigned_to'
                             language: 'en'
+                        }
+                    },
+                    {
+                        table: 'par_dashboard_permission'
+                        id: '31d19031d7d6473abb39a232910deef7'
+                        key: {
+                            dashboard: 'd213f32cf0a1412595b3c36ebabc6861'
+                            user: 'NULL'
+                            group: 'NULL'
+                            role: {
+                                id: '5c8c653afd1f4557b46077e5da9d472b'
+                                key: {
+                                    name: 'x_parc_info.manager'
+                                }
+                            }
                         }
                     },
                     {
@@ -1000,6 +1083,21 @@ declare global {
                         id: '5c8c653afd1f4557b46077e5da9d472b'
                         key: {
                             name: 'x_parc_info.manager'
+                        }
+                    },
+                    {
+                        table: 'par_dashboard_permission'
+                        id: '620d4dc484db4fe089b6196684495eaf'
+                        key: {
+                            dashboard: 'd213f32cf0a1412595b3c36ebabc6861'
+                            user: 'NULL'
+                            group: 'NULL'
+                            role: {
+                                id: 'cdbe27643a744328befe525d40dfb6f2'
+                                key: {
+                                    name: 'x_parc_info.user'
+                                }
+                            }
                         }
                     },
                     {
@@ -1387,6 +1485,14 @@ declare global {
                                 }
                             }
                             element: 'assigned_to'
+                        }
+                    },
+                    {
+                        table: 'par_dashboard_visibility'
+                        id: '9c06e6c3c7344bd391eedd5f26367a5f'
+                        key: {
+                            dashboard: 'd213f32cf0a1412595b3c36ebabc6861'
+                            experience: '08c73d60537101100834ddeeff7b1287'
                         }
                     },
                     {
