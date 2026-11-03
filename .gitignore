@@ -5,3 +5,6 @@ node_modules/
 target/
 *.tsbuildinfo
 .jest_cache
+# Configuration locale de l'éditeur (VS Code, JetBrains) : propre à chaque poste
+.vscode/
+.idea/
